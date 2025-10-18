@@ -1,0 +1,65 @@
+"""
+常量定义
+"""
+
+# 任务状态
+TASK_STATUS_OPEN = 'open'
+TASK_STATUS_TAKEN = 'taken'
+TASK_STATUS_DONE = 'done'
+TASK_STATUS_CANCELLED = 'cancelled'
+
+TASK_STATUS_CHOICES = [
+    (TASK_STATUS_OPEN, '待接单'),
+    (TASK_STATUS_TAKEN, '已接单'),
+    (TASK_STATUS_DONE, '已完成'),
+    (TASK_STATUS_CANCELLED, '已取消'),
+]
+
+# 门店认证状态
+CERT_STATUS_PENDING = 'pending'
+CERT_STATUS_APPROVED = 'approved'
+CERT_STATUS_REJECTED = 'rejected'
+
+CERT_STATUS_CHOICES = [
+    (CERT_STATUS_PENDING, '待审核'),
+    (CERT_STATUS_APPROVED, '已通过'),
+    (CERT_STATUS_REJECTED, '已拒绝'),
+]
+
+# 投诉状态
+COMPLAINT_STATUS_PENDING = 'pending'
+COMPLAINT_STATUS_PROCESSING = 'processing'
+COMPLAINT_STATUS_RESOLVED = 'resolved'
+COMPLAINT_STATUS_REJECTED = 'rejected'
+
+COMPLAINT_STATUS_CHOICES = [
+    (COMPLAINT_STATUS_PENDING, '待处理'),
+    (COMPLAINT_STATUS_PROCESSING, '处理中'),
+    (COMPLAINT_STATUS_RESOLVED, '已解决'),
+    (COMPLAINT_STATUS_REJECTED, '已拒绝'),
+]
+
+# 用户角色
+USER_ROLE_EMPLOYER = 'employer'
+USER_ROLE_WORKER = 'worker'
+USER_ROLE_BOTH = 'both'
+
+USER_ROLE_CHOICES = [
+    (USER_ROLE_EMPLOYER, '雇主'),
+    (USER_ROLE_WORKER, '工人'),
+    (USER_ROLE_BOTH, '双重角色'),
+]
+
+# 分类编码
+CATEGORY_DECORATION = 'decoration'
+CATEGORY_ADVERTISING = 'advertising'
+CATEGORY_HOUSEHOLD = 'household'
+CATEGORY_OTHER = 'other'
+
+CATEGORY_CHOICES = [
+    (CATEGORY_DECORATION, '装修类用工'),
+    (CATEGORY_ADVERTISING, '广告类用工'),
+    (CATEGORY_HOUSEHOLD, '家居类用工'),
+    (CATEGORY_OTHER, '其他类用工'),
+]
+

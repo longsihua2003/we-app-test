@@ -1,0 +1,34 @@
+# Django核心
+Django==3.2.25
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+
+# 数据库
+# mysqlclient==2.2.1  # 如果安装失败，使用 PyMySQL
+PyMySQL==1.1.0
+
+# 缓存和消息队列
+redis==5.0.1
+django-redis==5.4.0
+
+# 异步任务
+celery==5.3.4
+
+# 跨域和过滤
+django-cors-headers==4.3.1
+django-filter==23.5
+
+# 工具库
+python-dotenv==1.0.0
+requests==2.31.0
+Pillow==10.1.0
+
+# 阿里云OSS
+oss2==2.18.3
+
+# 雪花ID生成
+snowflake-id==1.0.2
+
+# swagger
+drf-yasg==1.21.7
+
